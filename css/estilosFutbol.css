@@ -1,0 +1,86 @@
+/* estilosFutbol.css */
+body {
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                url('https://cdn0.celebritax.com/sites/default/files/styles/watermark_100/public/1535649516-asi-quedo-sorteo-grupos-champions-league-2018-2019.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Letras "más padres" con efecto Neón */
+.header-section h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4.5rem;
+    letter-spacing: 3px;
+    color: #ffffff;
+    /* Resplandor azul Champions */
+    text-shadow: 0 0 10px #007bff, 0 0 20px #007bff, 0 0 30px #007bff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.header-section h1 img {
+    width: 80px; 
+    height: auto;
+    vertical-align: middle;
+    margin-right: 20px;
+    filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(255,255,255,0.8));
+}
+
+.team-card {
+    border-radius: 15px;
+    overflow: hidden;
+    color: #333;
+    border: none;
+    animation: fadeInRight 0.8s ease-out;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+.team-title {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #1a1a1a;
+    font-size: 2.5rem;
+    border-bottom: 3px solid #007bff; 
+    display: inline-block;
+}
+
+.badge-img {
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.2));
+    transition: transform 0.4s;
+}
+
+.badge-img:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.description-box {
+    max-height: 150px;
+    overflow-y: auto;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #007bff; 
+}
+
+
+.btn-success {
+    background-color: #007bff;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(-50px); }
+    to { opacity: 1; transform: translateX(0); }
+}
